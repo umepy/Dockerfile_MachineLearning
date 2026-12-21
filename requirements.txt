@@ -11,6 +11,6 @@ neologdn
 tqdm
 scikit-learn
 seaborn
-lightgbm==2.2.3
+lightgbm==4.7.0
 xgboost
 optuna
